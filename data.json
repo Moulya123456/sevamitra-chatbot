@@ -1,0 +1,84 @@
+[
+ 
+ {
+    "question": "How to apply PAN card",
+    "answer": "To apply for PAN card, here are the details.\n1. Visit NSDL or UTIITSL website\n2.Select application type\n3. Fill your details\n4. Upload documents\n5. Pay the fee\n6. Submit and track status\nEnsure your Aadhaar details are updated first, as the system now mandates that PAN data must strictly align with Aadhaar records."
+  },
+     {
+    "question": "How to update PAN card",
+    "answer": "To update the PAN card, here are the details.\n1. Visit NSDL or UTIITSL website\n2. Select PAN correction form\n3. Fill your details\n4. Upload documents\n5. Pay the fee\n6. Submit and track status\nEnsure your Aadhaar details are updated first, as the system now mandates that PAN data must strictly align with Aadhaar records."
+  },
+  {
+    "question": "How to apply Aadhaar card",
+    "answer": "To apply for AADHAR card, here are the details.\n1. Visit nearest Aadhaar center\n2. Fill enrollment form\n3. Submit documents\n4. Provide biometrics\n5. Collect acknowledgment slip"
+  },
+  {
+    "question": "How to update Aadhaar card",
+    "answer": "To update for AADHAR card, here are the details.\n1. Visit UIDAI website\n2. Login using Aadhaar number\n3. Select update details\n4. Upload documents\n5. Submit request\n6. Track status"
+  },
+  {
+    "question": "Documents for PAN card",
+    "answer": "Identity proof, address proof, and date of birth proof"
+  },
+  {
+    "question": "How to apply ration card",
+    "answer": "To apply for RATION card, here are the details.\n1. Visit state food department website\n2. Fill application form\n3. Upload documents\n4. Submit application\n5. Verification process\n6. Receive ration card"
+  },
+  {
+    "question": "Documents for ration card",
+    "answer": "Address proof, identity proof, income proof"
+  },
+  {
+    "question": "How to apply voter ID",
+    "answer": "To apply for VOTER ID card, here are the details.\n1. Visit NVSP website\n2. Fill Form 6\n3. Upload documents\n4. Submit form\n5. Track application status"
+  },
+  {
+    "question": "Documents for voter ID",
+    "answer": "Identity proof, address proof, passport size photo"
+  },
+  {
+    "question": "How to apply passport",
+    "answer": "Passport application require an appointment at a Seva Kendra.Ensure you have your original documents ready.\n1. Visit Passport Seva website\n2. Register/login\n3. Fill application form\n4. Pay fee\n5. Book appointment\n6. Visit passport office"
+  },
+  {
+    "question": "Documents for passport",
+    "answer": "Identity proof, address proof, birth certificate"
+  },
+  {
+    "question": "How to apply income certificate",
+    "answer": "To apply for INCOME certificate, here are the details.\n1. Visit state e-district portal\n2. Fill application form\n3. Upload documents\n4. Submit application\n5. Verification\n6. Download certificate"
+  },
+  {
+    "question": "How to apply caste certificate",
+    "answer": "To apply for CASTE certificate, here are the details.\n1. Visit state e-district portal\n2. Fill caste certificate form\n3. Upload documents\n4. Submit application\n5. Verification\n6. Download certificate"
+  },
+  {
+    "question": "How to get duplicate marks card",
+    "answer": "1. Visit your board/university website\n2. Apply for duplicate marks card\n3. Fill form\n4. Pay fee\n5. Submit application\n6. Receive duplicate marks card"
+  },
+  {
+  "question": "How to renew income certificate",
+  "answer": "To renew for INCOME certificate, here are the details.\n1. Visit your state's e-District portal\n2. Login with your credentials\n3. Select 'Renew Income Certificate'\n4. Update required details\n5. Upload supporting documents\n6. Submit application\n7. Track status and download renewed certificate"
+},
+{
+  "question": "Income certificate renewal process",
+  "answer": "1. Visit e-District portal\n2. Login to your account\n3. Choose renewal option\n4. Update income details\n5. Upload documents\n6. Submit and track status"
+},
+{
+  "question": "Documents for income certificate renewal",
+  "answer": "Previous income certificate, identity proof, address proof, latest income proof (salary slip or affidavit)"
+},
+{
+  "question": "How to renew caste certificate",
+  "answer": "1. Visit state e-District portal\n2. Login to your account\n3. Select 'Renew Caste Certificate'\n4. Verify or update details\n5. Upload required documents\n6. Submit application\n7. Download renewed certificate after approval"
+},
+{
+  "question": "Caste certificate renewal steps",
+  "answer": "1. Go to e-District portal\n2. Login\n3. Select caste certificate renewal\n4. Upload documents\n5. Submit application\n6. Track status"
+},
+{
+  "question": "Documents for caste certificate renewal",
+  "answer": "Previous caste certificate, identity proof, address proof, supporting caste verification documents"
+}
+
+]

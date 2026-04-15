@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nagrik-AI</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body { font-family: 'Poppins', sans-serif; }
+
+/* Glass effect */
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.7);
+}
+
+/* Chat animation */
+.msg {
+  animation: fade 0.3s ease-in-out;
+}
+@keyframes fade {
+  from {opacity:0; transform: translateY(10px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+/* Typing dots */
+.typing span {
+  animation: blink 1.5s infinite;
+}
+.typing span:nth-child(2){animation-delay:0.2s;}
+.typing span:nth-child(3){animation-delay:0.4s;}
+
+@keyframes blink {
+  0%,100% {opacity:0.2;}
+  50% {opacity:1;}
+}
+</style>
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-white to-purple-100 h-screen flex flex-col">
+
+<!-- HEADER -->
+<header class="glass shadow-lg px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-800 to-purple-600 text-transparent bg-clip-text">
+        Nagrik-AI 🤖
+    </h1>
+    <span class="text-green-600 font-semibold text-sm">● Online</span>
+</header>
+
+<!-- CHAT AREA -->
+<main id="chat" class="flex-1 overflow-y-auto p-6 space-y-4 max-w-3xl mx-auto w-full">
+
+    <!-- Welcome -->
+    <div class="msg flex">
+        <div class="glass px-5 py-3 rounded-2xl shadow max-w-xs">
+            👋 Hello! Ask about PAN, Aadhaar, Passport, Income Certificate, etc.
+        </div>
+    </div>
+
+</main>
+
+<!-- QUICK ACTIONS -->
+
+
+<!-- INPUT -->
+<div class="glass p-3 flex gap-2 items-center shadow-xl">
+    <input id="input" class="flex-1 bg-transparent outline-none px-4 py-2" placeholder="Ask your query...">
+    <button onclick="send()" class="bg-gradient-to-r from-blue-700 to-purple-600 text-white px-5 py-2 rounded-full hover:scale-105 transition">
+        Send
+    </button>
+</div>
+
+<script>
+const chat = document.getElementById("chat");
+
+function addMsg(text, user=false){
+    let div = document.createElement("div");
+    div.className = "msg flex " + (user ? "justify-end" : "justify-start");
+
+    div.innerHTML = `
+        <div class="${user ? 'bg-blue-700 text-white' : 'glass'} px-4 py-3 rounded-2xl shadow max-w-xs">
+            ${text.replace(/\n/g,"<br>")}
+        </div>
+    `;
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+}
+
+// Typing indicator
+function typing(){
+    let div = document.createElement("div");
+    div.className = "msg flex";
+    div.id = "typing";
+
+    div.innerHTML = `
+        <div class="glass px-4 py-3 rounded-2xl shadow typing">
+            <span>.</span><span>.</span><span>.</span>
+        </div>
+    `;
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+}
+
+async function send(){
+    let input = document.getElementById("input");
+    let text = input.value.trim();
+    if(!text) return;
+
+    addMsg(text, true);
+    input.value = "";
+
+    typing();
+
+    try{
+        let res = await fetch("http://127.0.0.1:5000/chat",{
+            method:"POST",
+            headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({message:text})
+        });
+
+        let data = await res.json();
+
+        document.getElementById("typing").remove();
+        addMsg(data.response);
+
+    }catch{
+        document.getElementById("typing").remove();
+        addMsg("⚠️ Backend not running");
+    }
+}
+
+function quick(text){
+    document.getElementById("input").value = text;
+    send();
+}
+</script>
+
+</body>
+</html>
